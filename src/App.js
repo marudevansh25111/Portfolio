@@ -582,7 +582,7 @@ const Portfolio = () => {
               <h3>Multiple Conference Publications</h3>
               <p>5+ papers accepted at prestigious conferences</p>
               <p className="achievement-desc">
-                Research contributions at ACM IKDD CODS, ACM SAC YRS, and IEEE IC2SDT conferences.
+                Research contributions at ACM IKDD CODS, ACM SAC , and IEEE IC2SDT conferences.
               </p>
             </div>
           </div>
