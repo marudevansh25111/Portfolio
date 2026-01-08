@@ -91,7 +91,7 @@ const Portfolio = () => {
             <div className="about-text">
               <p>
                 I'm a Master's student in Computer Science and Engineering at the National Institute of Technology, Rourkela, 
-                with a strong academic record (CGPA: 8.65). My research interests lie in graph clustering, self-supervised learning, 
+                with a strong academic record (CGPA: 9.09). My research interests lie in graph clustering, self-supervised learning, 
                 and machine learning optimization techniques.
               </p>
               <p>
@@ -107,7 +107,7 @@ const Portfolio = () => {
             </div>
             <div className="stats-grid">
               <div className="stat-card">
-                <div className="stat-number">8.65</div>
+                <div className="stat-number">9.09</div>
                 <div className="stat-label">M.Tech CGPA</div>
               </div>
               <div className="stat-card">
